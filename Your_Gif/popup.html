@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <title>Corner GIFs</title>
+  <link rel="stylesheet" href="popup.css"/>
+</head>
+<body>
+
+  <div class="gif-item">
+    <div class="gif-header">
+      <img class="gif-preview" id="preview1" src="" alt=""/>
+      <span class="gif-label">GIF 1</span>
+    </div>
+    <input type="text" id="url1" placeholder="Your url here..."/>
+  </div>
+
+  <div class="gif-item">
+    <div class="gif-header">
+      <img class="gif-preview" id="preview2" src="" alt=""/>
+      <span class="gif-label">GIF 2</span>
+    </div>
+    <input type="text" id="url2" placeholder="Your url here..."/>
+  </div>
+
+  <div class="interval-row">
+    <span>Alternar a cada</span>
+    <input type="number" id="interval" value="5" min="1" max="60"/>
+    <span>segundos</span>
+  </div>
+
+  <button id="saveBtn">SALVAR</button>
+  
+  <div>
+    1. Cole a URL do GIF nos campos acima<br/>
+    2. Defina quantos segundos cada GIF fica na tela<br/>
+    3. Clique em Salvar<br/>
+    4. Recarregue a página para aplicar
+  </div>
+  <div class="saved" id="saved">✓ salvo!</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
+
